@@ -8,7 +8,7 @@ Developed by Oscar Lagervall
 
 Explore the CoreXY platform through an interactive 3D visualization of the mechanical design.
 
-[Launch CoreXY Lab]([DIN-LÄNK-HÄR](https://headless-fgwfuvajxtt-mensskyddtillalla-1411.wix-site-host.com/?utm_source=chatgpt.com))
+https://headless-fgwfuvajxtt-mensskyddtillalla-1411.wix-site-host.com/?utm_source=chatgpt.com 
 
 ## Project Overview
 
