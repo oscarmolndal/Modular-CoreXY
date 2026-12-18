@@ -4,6 +4,12 @@
 **Mechanical Design & Product Development – Plejd, 2026**  
 Developed by Oscar Lagervall
 
+## Interactive 3D Visualization
+
+Explore the CoreXY platform through an interactive 3D visualization of the mechanical design.
+
+[Launch CoreXY Lab]([DIN-LÄNK-HÄR](https://headless-fgwfuvajxtt-mensskyddtillalla-1411.wix-site-host.com/?utm_source=chatgpt.com))
+
 ## Project Overview
 
 This project was carried out during my internship at Plejd as part of my education in Mechanical Design and Product Development at Campus Mölndal.
